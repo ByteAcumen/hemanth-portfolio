@@ -1,0 +1,9 @@
+name = "portfolio-api"
+main = "src/index.js"
+compatibility_date = "2026-11-01"
+
+# Public, non-secret settings. GITHUB_TOKEN (read-only, public data) is a secret:
+#   npx wrangler secret put GITHUB_TOKEN
+[vars]
+GITHUB_USER = "ByteAcumen"
+PIPELINE_REPO = "ByteAcumen/hemanth-portfolio"

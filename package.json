@@ -1,0 +1,61 @@
+{
+  "name": "hemanth-portfolio",
+  "version": "2.0.0",
+  "description": "Personal portfolio: scroll-driven 3D world, live GitHub data and an on-edge AI agent.",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "lint": "eslint src tests worker/src",
+    "test": "vitest run",
+    "size": "size-limit",
+    "check": "npm run lint && npm test && npm run build && npm run size"
+  },
+  "author": "H H Hemanth Kumar",
+  "license": "MIT",
+  "dependencies": {
+    "@fontsource-variable/inter-tight": "^5.3.1",
+    "@fontsource-variable/sora": "^5.3.1",
+    "@fontsource/instrument-serif": "^5.3.1",
+    "@react-three/drei": "^10.7.9",
+    "@react-three/fiber": "^9.8.2",
+    "@react-three/postprocessing": "^3.2.2",
+    "animejs": "^5.0.0",
+    "gsap": "^3.15.1",
+    "lenis": "^1.3.30",
+    "postprocessing": "^6.39.6",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "three": "^0.187.0"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@size-limit/file": "^14.3.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "eslint": "^10.16.0",
+    "eslint-plugin-react-hooks": "^7.1.1",
+    "globals": "^17.15.0",
+    "size-limit": "^14.3.0",
+    "vite": "^8.4.1",
+    "vitest": "^5.1.2"
+  },
+  "private": true,
+  "engines": {
+    "node": ">=20"
+  },
+  "size-limit": [
+    {
+      "name": "JS total (gzip)",
+      "path": "dist/assets/*.js",
+      "limit": "520 kB",
+      "gzip": true
+    },
+    {
+      "name": "CSS (gzip)",
+      "path": "dist/assets/*.css",
+      "limit": "20 kB",
+      "gzip": true
+    }
+  ]
+}
